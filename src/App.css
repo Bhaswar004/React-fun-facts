@@ -5,7 +5,7 @@ body{
   margin: 0%;
   font-family: Inter;
   background-color: #282D35;
-  color: white
+  color: white;
 }
 nav{
   display:flex;
@@ -18,8 +18,8 @@ header{
   padding: 30px 25px;
 }
 nav > img{
-  width: 40 px;
-    background-color: #21222A; /* Match header background */
+  width: 40px;
+  background-color: #21222A;
   border-radius: 5px; 
   margin-right: 7px;
 }
@@ -29,12 +29,10 @@ nav > span{
 }
 main{
   padding: 60px 30px;
-  background-image: url(/src/react-2.svg);
-  background-repeat: no-repeat ;
-  background-position-x: right;
-  background-position-y: 65%;
+  background-image: url("./react-2.svg");
+  background-repeat: no-repeat;
+  background-position: right 65%;
   background-size: 350px 350px;
-  
 }
 main > h1{
   margin: 0;
